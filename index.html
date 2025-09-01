@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta para Pikena</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="envelope"></div>
+    <div class="cover"></div>
+    <div class="lid"></div>
+    <div class="card">
+      <h1 class="message">Para a minha amada Pikena,</h1>
+      <div class="pikachu">
+        <div class="limbs"></div>
+        <div class="heart"></div>
+        <div class="arms"></div>
+        <div class="smile"></div>
+      </div>
+      <button class="open-memories-btn" id="open-memories-btn">Abrir Memórias</button>
+    </div>
+    <div class="shadow"></div>
+  </div>
+
+  <script>
+    // Script para a animação do envelope
+    const container = document.querySelector('.container');
+    container.addEventListener('click', () => {
+        if (!container.classList.contains('open')) {
+            container.classList.add('open');
+        }
+    });
+
+    // Script para o botão redirecionar
+    document.getElementById('open-memories-btn').addEventListener('click', function(e) {
+      // Impede que o clique no botão também feche o envelope
+      e.stopPropagation(); 
+      window.location.href = 'index2.html';
+    });
+  </script>
+</body>
+</html>
